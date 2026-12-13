@@ -1,0 +1,7 @@
+Package: *
+Pin: origin "packages.mythicos.hastag.fr"
+Pin-Priority: 800
+
+Package: *
+Pin: release o=linuxmint,c=upstream
+Pin-Priority: 700

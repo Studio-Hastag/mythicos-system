@@ -1,0 +1,5 @@
+mythicos-system: file-in-usr-local usr/local/bin/apt
+mythicos-system: file-in-usr-local usr/local/bin/highlight-mint
+mythicos-system: file-in-usr-local usr/local/bin/search
+mythicos-system: dir-in-usr-local usr/local/bin/
+mythicos-system: package-installs-apt-preferences etc/apt/preferences.d/official-extra-repositories.pref
