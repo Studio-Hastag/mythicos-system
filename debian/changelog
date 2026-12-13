@@ -1,3 +1,12 @@
+mythicos-system (1.0.1) aurora; urgency=medium
+
+  * Declare Conflicts, Replaces, and Provides for mintsystem in
+    debian/control to resolve file overwrite errors on installation.
+
+  * Update debhelper-compat to 13 and Standards-Version to 4.7.0.
+
+ -- Studio Hastag <contact@hastag.fr>  Sun, 13 Dec 2026 16:38:00 +0100
+
 mythicos-system (1.0.0) aurora; urgency=medium
 
   * Initial release.
