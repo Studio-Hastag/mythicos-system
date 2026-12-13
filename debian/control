@@ -2,8 +2,8 @@ Source: mythicos-system
 Section: admin
 Priority: optional
 Maintainer: Studio Hastag <contact@hastag.fr>
-Build-Depends: debhelper (>= 9)
-Standards-Version: 3.9.5
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.0
 
 Package: mythicos-system
 Architecture: all
@@ -14,6 +14,9 @@ Depends: python3 (>= 3.3),
          mythicos-common,
          mythicos-info,
          ${misc:Depends}
+Conflicts: mintsystem
+Replaces: mintsystem
+Provides: mintsystem
 Description: MythicOS System Base Package
  Used by the desktop and other MythicOS tools to gather
  information and process common system tasks.
